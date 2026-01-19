@@ -1,0 +1,78 @@
+ @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');                  
+
+body {
+    background: #bfc7ff;
+    background: linear-gradient(0deg,rgba(191, 199, 255, 1) 0%, rgba(79, 111, 255, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.card-login {
+    background: white;
+    width: 350px;
+    padding:30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card {
+    box-shadow: 0 4px 10px rgba(0,0,0,0,1);
+}
+
+h1{
+    display: inline-block;
+    border-bottom: 3px solid rgb(149, 149, 255);
+    font-size: 23px;
+    margin-top: 2px;
+    margin-bottom: 20px;
+}
+
+#email{
+    font-size: 15px;
+    height:30px;
+    width: 220px;
+    display: block;
+    border: 0.5px solid #000;
+    border-radius: 5px;
+    outline: none;
+}
+#senha{
+    font-size: 15px;
+    height:30px;
+    width: 220px;
+    display: block;
+    border: 0.5px solid #000;
+    border-radius: 5px;
+    outline: none;
+}
+
+.Lembrar{
+    margin-top: 20px;
+}
+   
+#botao{
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+    font-size: 15px;
+    width: 150px;
+    height: 33px;
+    border: 0.5px solid #000;
+    border-radius: 30px;
+}
+
+#botao:hover{
+    background: #5a7cff;
+    color: white;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+#mensagem {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+}
